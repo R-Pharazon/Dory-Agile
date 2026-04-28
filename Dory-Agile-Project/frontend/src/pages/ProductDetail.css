@@ -1,0 +1,42 @@
+.product-detail-wrapper {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.product-img-container {
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.breadcrumb-item a {
+  color: #0fa39d;
+  text-decoration: none;
+  font-size: 0.9rem;
+}
+
+.breadcrumb-item.active {
+  font-size: 0.9rem;
+}
+
+.btn-hidoc-primary:hover {
+  filter: brightness(0.9);
+}
+
+section h6 {
+  color: #333;
+  margin-bottom: 8px;
+  text-transform: uppercase;
+  font-size: 0.8rem;
+  letter-spacing: 0.5px;
+}
+
+.input-group .btn {
+  border-color: #eee;
+}
+
+.input-group input {
+  border-color: #eee;
+  font-weight: bold;
+}

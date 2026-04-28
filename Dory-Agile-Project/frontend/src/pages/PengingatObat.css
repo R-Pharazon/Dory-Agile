@@ -1,0 +1,79 @@
+.pengingat-wrapper {
+  background-color: #f4f9f9;
+  min-height: 100vh;
+}
+
+.reminder-card {
+  border: 1px solid #eaeaea;
+  border-radius: 16px;
+  background-color: #fff;
+  transition: all 0.3s ease;
+}
+
+.reminder-card:hover {
+  box-shadow: 0 10px 25px rgba(15, 163, 157, 0.08);
+  border-color: #0fa39d;
+}
+
+.med-icon-box {
+  width: 50px;
+  height: 50px;
+  background-color: #e6f5f5;
+  color: #0fa39d;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+}
+
+.med-icon-box.inactive {
+  background-color: #f8f9fa;
+  color: #adb5bd;
+}
+
+.time-bubble {
+  background-color: #e6f5f5;
+  color: #0fa39d;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.85rem;
+  display: inline-block;
+}
+
+.time-bubble.inactive {
+  background-color: #f8f9fa;
+  color: #6c757d;
+}
+
+.form-switch .form-check-input {
+  width: 2.5em;
+  height: 1.25em;
+  cursor: pointer;
+}
+
+.form-switch .form-check-input:checked {
+  background-color: #0fa39d;
+  border-color: #0fa39d;
+}
+
+.time-input-group {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.btn-hidoc-primary {
+  background-color: #0FA39D;
+  border: 2px solid #0FA39D;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-hidoc-primary:hover {
+  background-color: #0c8a84;
+  border-color: #0c8a84;
+  color: white;
+  transform: translateY(-2px);
+}

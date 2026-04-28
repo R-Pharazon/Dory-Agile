@@ -1,0 +1,48 @@
+/* src/component/ProductActions.css */
+
+.actions-box {
+  border-left: 6px solid #0fa39d !important;
+}
+
+.btn-action {
+  padding: 12px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.8rem;
+  transition: all 0.2s;
+  border: none;
+  display: flex;
+  align-items: center;
+}
+
+.btn-action.edit {
+  background-color: #e3f2fd;
+  color: #1976d2;
+}
+.btn-action.hapus {
+  background-color: #ffebee;
+  color: #d32f2f;
+}
+.btn-action.detail {
+  background-color: #f3e5f5;
+  color: #7b1fa2;
+}
+.btn-action.history-jual {
+  background-color: #e8f5e9;
+  color: #2e7d32;
+}
+.btn-action.history-beli {
+  background-color: #fff3e0;
+  color: #ef6c00;
+}
+
+.btn-action:hover {
+  transform: translateY(-3px);
+  filter: brightness(0.95);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.border-dashed {
+  border-style: dashed !important;
+  border-width: 2px !important;
+}

@@ -1,0 +1,87 @@
+/* src/pages/Checkout.css */
+
+.checkout-wrapper {
+  background-color: #f4f9f9;
+  min-height: 100vh;
+}
+
+.checkout-container {
+  max-width: 550px;
+  margin: 0 auto;
+}
+
+.checkout-card {
+  background-color: #ffffff;
+  border: 1px solid #eaeaea;
+  border-radius: 20px; /* Kembali bulat dan tidak tajam */
+  overflow: hidden;
+}
+
+.checkout-tabs {
+  display: flex;
+  background-color: #fafafa;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.checkout-tab-item {
+  flex: 1;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #a0a0a0;
+  cursor: pointer;
+  border-bottom: 3px solid transparent;
+  transition: all 0.2s;
+}
+
+.checkout-tab-item.active {
+  color: #0fa39d;
+  border-bottom: 3px solid #0fa39d;
+  background-color: #ffffff;
+}
+
+.payment-item {
+  display: flex;
+  align-items: flex-start;
+  padding: 18px 25px;
+  border-bottom: 1px solid #f9f9f9;
+  cursor: pointer;
+}
+
+.payment-icon-box {
+  width: 40px;
+  height: 40px;
+  background: #f0fafa;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 15px;
+  font-size: 1.2rem;
+}
+
+.payment-label {
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.payment-warning {
+  font-size: 0.75rem;
+  display: flex;
+  gap: 6px;
+  margin-top: 4px;
+}
+
+.payment-radio {
+  margin-left: auto;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+  accent-color: #0fa39d;
+}
+
+.custom-switch:checked {
+  background-color: #0fa39d !important;
+  border-color: #0fa39d !important;
+}

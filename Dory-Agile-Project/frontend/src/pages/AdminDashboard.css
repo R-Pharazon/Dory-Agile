@@ -1,0 +1,80 @@
+.admin-table thead th {
+  background-color: #f8f9fa;
+  padding: 18px 15px;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #777;
+  border-top: none;
+}
+
+.admin-table tbody td {
+  padding: 20px 15px;
+  vertical-align: middle;
+  border-color: #f1f1f1;
+}
+
+.table-active-row {
+  background-color: #f0fafa !important;
+  border-left: 4px solid #0fa39d;
+}
+
+.status-dot {
+  height: 8px;
+  width: 8px;
+  border-radius: 50%;
+  display: inline-block;
+  margin-right: 8px;
+}
+
+.status-dot.aktif {
+  background-color: #2e7d32;
+}
+.status-dot.non-aktif {
+  background-color: #9e9e9e;
+}
+.status-dot.menipis {
+  background-color: #d32f2f;
+}
+
+.admin-container {
+  min-height: 100vh;
+  background-color: #fbfcfc;
+}
+
+.admin-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px);
+  z-index: 1050;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.admin-modal-content {
+  width: 100%;
+  max-width: 600px;
+  max-height: 90vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.admin-modal-content:has(input[type="password"]) {
+  max-width: 400px;
+}
+
+.modal-header-custom {
+  background-color: #fafafa;
+  border-top-left-radius: 16px;
+  border-top-right-radius: 16px;
+}
+
+.icon-brand-color {
+  color: #0fa39d !important;
+}

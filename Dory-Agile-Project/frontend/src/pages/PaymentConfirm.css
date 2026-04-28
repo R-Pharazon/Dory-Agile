@@ -1,0 +1,138 @@
+/* src/pages/PaymentConfirm.css */
+
+.payment-confirm-wrapper {
+  background-color: #f8f9fa;
+  min-height: 100vh;
+}
+
+.payment-confirm-container {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.payment-info-alert {
+  background-color: #e6f5f5;
+  color: #0fa39d;
+  border: 1px solid #cbecec;
+  border-radius: 8px;
+  padding: 12px 16px;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.timer-box {
+  background-color: #fdf3f3;
+  color: #d32f2f;
+  padding: 5px 12px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-size: 1rem;
+}
+
+.va-number-box {
+  background-color: #f8f9fa;
+  border: 1px solid #eaeaea;
+  border-radius: 8px;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.va-number-text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.btn-salin {
+  color: #0fa39d;
+  border: 1px solid #0fa39d;
+  background-color: transparent;
+  padding: 4px 15px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.btn-salin:hover {
+  background-color: #e6f5f5;
+}
+
+.accordion-custom-button {
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 1px solid #eaeaea;
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #333;
+}
+
+.btn-cek-status {
+  background-color: #0fa39d;
+  color: white;
+  font-weight: bold;
+  padding: 14px;
+  width: 100%;
+  border-radius: 8px;
+  border: none;
+  transition: background-color 0.2s;
+}
+
+.btn-cek-status:hover {
+  background-color: #0c8a84;
+}
+
+.custom-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 9999;
+  backdrop-filter: blur(4px);
+}
+
+.custom-modal-content {
+  background: white;
+  width: 90%;
+  max-width: 380px;
+  border-radius: 20px;
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.qris-frame {
+  border: 2px solid #f0f0f0;
+  transition: transform 0.3s ease;
+}
+
+.qris-frame:hover {
+  transform: scale(1.02);
+}
+
+.qris-frame img {
+  border-radius: 4px;
+}

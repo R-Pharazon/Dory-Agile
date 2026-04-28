@@ -1,0 +1,44 @@
+import express from "express";
+import symptomRoute from "./symptomRoute.js";
+import authRoute from "./authRoute.js";
+import categoryRoute from "./categoryRoute.js";
+import productRoute from "./productRoute.js";
+import transactionRoute from "./transactionRoute.js";
+import prescriptionRoute from "./prescriptionRoute.js";
+import consultationRoute from "./consultationRoute.js";
+import adminRoute from "./adminRoute.js";
+import specializationRoute from "./specializationRoute.js";
+import superAdminRoute from "./superAdminRoute.js";
+import hospitalRoute from "./hospitalRoute.js";
+import branchAdminRoute from "./branchAdminRoute.js";
+import branchRoute from "./branchRoute.js";
+import reminderRoute from "./reminderRoute.js";
+import patientRoute from './patientRoute.js';
+import cartRoute from './cartRoute.js';
+import doctorRoute from "./doctorRoute.js";
+import doctorActionRoute from "./doctorActionRoute.js";
+import scheduleRoute from "./scheduleRoute.js";
+
+const router = express.Router();
+
+router.use("/symptoms", symptomRoute);
+router.use("/auth", authRoute);
+router.use("/categories", categoryRoute);
+router.use("/products", productRoute);
+router.use("/transactions", transactionRoute);
+router.use("/prescriptions", prescriptionRoute);
+router.use("/consultations", consultationRoute);
+router.use("/admin", adminRoute);
+router.use("/specializations", specializationRoute);
+router.use("/superadmin", superAdminRoute);
+router.use("/hospitals-master", hospitalRoute);
+router.use("/branch-admins", branchAdminRoute);
+router.use("/branches-master", branchRoute);
+router.use("/reminders", reminderRoute);
+router.use("/patients", patientRoute);
+router.use("/cart", cartRoute);
+router.use("/doctors", doctorRoute); 
+router.use("/doctor-actions", doctorActionRoute);
+router.use("/schedules", scheduleRoute);
+
+export default router;

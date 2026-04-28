@@ -1,0 +1,189 @@
+:root {
+  --teal: #0aaead;
+  --teal-dark: #089090;
+  --teal-light: #e0f7f7;
+  --card-radius: 1.1rem;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.auth-body {
+  font-family: 'Nunito', sans-serif;
+  min-height: calc(100vh - 70px);
+  margin: 0;
+  background: #f0f4f8;
+  display: flex;
+  flex-direction: column;
+}
+
+.hero {
+  flex: 1;
+  position: relative;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  min-height: calc(100vh - 70px);
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background: url('https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&w=1400&q=60') center/cover no-repeat;
+  filter: brightness(.55);
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(120deg, rgba(10,174,173,.45) 0%, rgba(0,0,0,.35) 100%);
+}
+
+.cards-wrapper {
+  position: relative;
+  max-width: 420px;
+  width: 100%;
+  min-height: 520px;
+  margin: auto;
+  align-self: center;
+  z-index: 2;
+}
+
+.auth-card {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: rgba(255,255,255,.97);
+  border-radius: var(--card-radius);
+  box-shadow: 0 20px 60px rgba(0,0,0,.18);
+  padding: 2.2rem 2rem;
+  transition: transform 0.6s ease, opacity 0.4s ease, box-shadow 0.3s;
+  will-change: transform, opacity;
+}
+
+.auth-card:hover {
+  box-shadow: 0 20px 60px rgba(0,0,0,.18), 0 0 12px rgba(10,174,173,.25);
+}
+
+.auth-card h2 {
+  font-weight: 800;
+  font-size: 1.45rem;
+  color: #1a1a2e;
+  margin-bottom: 1.4rem;
+}
+
+.form-control,
+.form-select {
+  border: 1.5px solid #dde3ea;
+  border-radius: .55rem;
+  padding: .6rem .9rem;
+  font-size: .93rem;
+  transition: border-color .2s, box-shadow .2s;
+  color: #333;
+}
+
+.form-control::placeholder {
+  color: #aab0bc;
+}
+
+.form-control:focus,
+.form-select:focus {
+  border-color: var(--teal);
+  box-shadow: 0 0 0 3px rgba(10,174,173,.15);
+  outline: none;
+}
+
+.form-label-sm {
+  font-size: .82rem;
+  font-weight: 700;
+  color: #555;
+  margin-bottom: .3rem;
+}
+
+.btn-primary-teal {
+  background: var(--teal);
+  color: #fff;
+  border: none;
+  border-radius: .55rem;
+  font-weight: 700;
+  font-size: 1rem;
+  padding: .65rem;
+  width: 100%;
+  transition: background .2s, transform .15s;
+  letter-spacing: .02em;
+}
+
+.btn-primary-teal:hover {
+  background: var(--teal-dark);
+  transform: translateY(-1px);
+}
+
+.btn-primary-teal:active {
+  transform: translateY(0);
+}
+
+.link-teal {
+  color: var(--teal);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.link-teal:hover {
+  color: var(--teal-dark);
+  text-decoration: underline;
+}
+
+.form-mb {
+  margin-bottom: .85rem;
+}
+
+.alert-teal {
+  background: var(--teal-light);
+  border: 1px solid var(--teal);
+  color: var(--teal-dark);
+  border-radius: .55rem;
+  font-size: .88rem;
+  padding: .6rem .9rem;
+}
+
+.input-group .btn-eye {
+  border: 1.5px solid #dde3ea;
+  border-left: none;
+  background: #fff;
+  color: #888;
+  border-radius: 0 .55rem .55rem 0;
+}
+
+.input-group .btn-eye:focus {
+  box-shadow: none;
+}
+
+.input-group .form-control {
+  border-radius: .55rem 0 0 .55rem;
+}
+
+#loginCard {
+  transform: translateX(0);
+  opacity: 1;
+  z-index: 2;
+}
+
+#registerCard {
+  transform: translateX(100%);
+  opacity: 0;
+  z-index: 1;
+}
+
+.cards-wrapper.active #loginCard {
+  transform: translateX(-100%);
+  opacity: 0;
+  z-index: 1;
+}
+
+.cards-wrapper.active #registerCard {
+  transform: translateX(0);
+  opacity: 1;
+  z-index: 2;
+}

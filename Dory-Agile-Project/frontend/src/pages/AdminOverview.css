@@ -1,0 +1,83 @@
+.admin-layout {
+  min-height: 100vh;
+}
+.admin-sidebar {
+  width: 280px;
+  background: white;
+  border-right: 1px solid #f0f0f0;
+}
+.bg-nature {
+  background-color: #fcfdfc;
+  background-image: radial-gradient(#0fa39d05 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.nav-link {
+  color: #555;
+  font-weight: 600;
+  margin-bottom: 5px;
+  transition: all 0.3s;
+}
+.nav-link.active {
+  background-color: #0fa39d !important;
+  color: white !important;
+  box-shadow: 0 4px 12px rgba(15, 163, 157, 0.2);
+}
+.nav-link:hover:not(.active) {
+  background-color: #f0faf9;
+  color: #0fa39d;
+}
+
+.icon-box-warm {
+  background: #fff4e5;
+  color: #ff9800;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-box-soft {
+  background: #e3f2fd;
+  color: #2196f3;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-box-white {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  width: 45px;
+  height: 45px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kritis-card {
+  background: linear-gradient(135deg, #ff5f6d, #ffc371);
+}
+.nature-promo {
+  background: #f0faf9;
+  border: 1px dashed #0fa39d;
+}
+.stat-card {
+  transition: transform 0.3s;
+}
+.stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.hover-scale {
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+.hover-scale:hover {
+  transform: translateY(-3px);
+}

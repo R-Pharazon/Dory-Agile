@@ -1,0 +1,83 @@
+/* src/pages/Cart.css */
+
+.cart-item-card {
+  border-radius: 16px;
+  background: white;
+  border: 1px solid #f0f0f0;
+}
+
+.qty-control-btn {
+  width: 28px;
+  height: 28px;
+  color: #0fa39d;
+  background: transparent;
+  font-weight: bold;
+  font-size: 1.2rem;
+  transition: all 0.2s;
+}
+
+.qty-control-btn:hover {
+  background: #e6f5f5;
+  border-radius: 6px;
+}
+
+.qty-value {
+  width: 35px;
+  text-align: center;
+  font-weight: bold;
+}
+
+.btn-trash {
+  background: transparent;
+  border: none;
+  color: #ccc;
+  transition: color 0.2s;
+}
+
+.btn-trash:hover {
+  color: #dc3545;
+}
+
+/* Info Section styling */
+.info-pesanan-box {
+  background-color: #f0f9f9;
+  border: 1px solid #d1efef;
+}
+
+/* Carousel Section */
+.suggested-scroll-container {
+  display: flex;
+  overflow-x: auto;
+  gap: 15px;
+  scroll-behavior: smooth;
+  -webkit-overflow-scrolling: touch;
+}
+
+.suggested-scroll-container::-webkit-scrollbar {
+  height: 6px;
+}
+
+.suggested-scroll-container::-webkit-scrollbar-thumb {
+  background: #0fa39d;
+  border-radius: 10px;
+}
+
+.suggested-card {
+  min-width: 155px;
+  background: white;
+  border-radius: 12px;
+  border: 1px solid #eee;
+}
+
+.dashed-divider {
+  border-top: 2px dashed #eee;
+  margin: 15px 0;
+}
+
+.btn-hidoc-primary {
+  background-color: #0fa39d;
+  color: white;
+  font-weight: bold;
+  padding: 10px 25px;
+  border: none;
+}

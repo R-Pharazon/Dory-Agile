@@ -1,0 +1,87 @@
+.toko-hero {
+  background-color: #e6f5f5;
+  background-image:
+    radial-gradient(circle at right top, #bceae8, transparent 40%),
+    radial-gradient(circle at left bottom, #bceae8, transparent 40%);
+}
+
+.product-card-hover {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.product-card-hover:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 24px rgba(15, 163, 157, 0.15) !important; 
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-item {
+  padding: 10px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #555;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: all 0.2s;
+  margin-bottom: 4px;
+  font-size: 0.95rem;
+}
+
+.sidebar-item:hover, .sidebar-item.active {
+  background-color: #e6f5f5;
+  color: #0fa39d;
+  font-weight: bold;
+}
+
+.sidebar-sub-menu {
+  list-style: none;
+  padding-left: 12px;
+  margin-top: 4px;
+  margin-bottom: 8px;
+}
+
+.sidebar-sub-item {
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #666;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.sidebar-sub-item:hover, .sidebar-sub-item.active {
+  color: #0fa39d;
+  background-color: #f8f9fa;
+  font-weight: 600;
+}
+
+.btn-toggle-sub {
+  background: transparent;
+  border: none;
+  color: inherit;
+  padding: 2px 6px;
+  transition: transform 0.2s;
+}
+
+.btn-toggle-sub:hover {
+  color: #0fa39d;
+}
+
+.btn-search-icon {
+  background-color: #0fa39d;
+  width: 45px;
+  height: 45px;
+}
+
+.hero-suster-img {
+  height: 100%;
+  object-fit: contain;
+  margin-right: 0;
+  z-index: 0;
+}

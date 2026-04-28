@@ -1,0 +1,100 @@
+/* src/pages/TebusResep.css */
+
+.tebus-resep-wrapper {
+  background-color: #f4f9f9;
+  min-height: 100vh;
+}
+
+.upload-area {
+  border: 2px dashed #0fa39d;
+  background-color: #f0fafa;
+  border-radius: 16px;
+  padding: 40px 20px;
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.upload-area:hover {
+  background-color: #e6f5f5;
+  border-color: #0c8a84;
+}
+
+.upload-icon {
+  font-size: 3.5rem;
+  color: #0fa39d;
+  margin-bottom: 15px;
+}
+
+.resep-digital-card {
+  border: 1px solid #eaeaea;
+  border-radius: 12px;
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+  background-color: #fff;
+}
+
+.resep-digital-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+  border-color: #0fa39d;
+}
+
+.doctor-avatar {
+  width: 50px;
+  height: 50px;
+  background-color: #e6f5f5;
+  color: #0fa39d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Tabs */
+.resep-tabs {
+  display: flex;
+  background-color: #ffffff;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid #eaeaea;
+  margin-bottom: 25px;
+}
+
+.resep-tab-item {
+  flex: 1;
+  text-align: center;
+  padding: 15px 10px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: #888;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.resep-tab-item.active {
+  background-color: #0fa39d;
+  color: #ffffff;
+}
+
+/* Step-by-step Info */
+.step-box {
+  text-align: center;
+  padding: 20px;
+}
+
+.step-icon-wrapper {
+  width: 60px;
+  height: 60px;
+  background-color: #e6f5f5;
+  color: #0fa39d;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  margin: 0 auto 15px auto;
+}

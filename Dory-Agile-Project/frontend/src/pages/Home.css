@@ -1,0 +1,88 @@
+.banner-section {
+  background: linear-gradient(to right, #ffffff, #dbe4e0);
+  min-height: 95vh;
+}
+
+.brand-text {
+  color: #093b52;
+}
+
+.banner-title {
+  color: #0fa39d;
+  font-size: 3.5rem;
+  line-height: 1.2;
+}
+
+.banner-banner-img {
+  width: 100%;
+  max-height: 650px;
+  object-fit: cover;
+  object-position: right center;
+
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 25%);
+  mask-image: linear-gradient(to right, transparent 0%, black 25%);
+}
+
+.btn-hidoc-primary {
+  background-color: #0fa39d;
+  border: 2px solid #0fa39d;
+  color: white;
+  transition: all 0.3s ease;
+}
+
+.btn-hidoc-primary:hover {
+  background-color: #0c8a84;
+  border-color: #0c8a84;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(15, 163, 157, 0.2) !important;
+}
+
+.btn-hidoc-outline {
+  color: #0fa39d;
+  border: 2px solid #0fa39d;
+  transition: all 0.3s ease;
+}
+
+.btn-hidoc-outline:hover {
+  background-color: #e6f5f5;
+  color: #0fa39d;
+  transform: translateY(-3px);
+  box-shadow: 0 8px 15px rgba(15, 163, 157, 0.1) !important;
+}
+
+.service-card {
+  transition: all 0.3s ease;
+  border: 1px solid transparent;
+  background-color: #fff;
+}
+
+.service-card:hover {
+  border-color: #e6f5f5;
+  box-shadow: 0 15px 35px rgba(15, 163, 157, 0.08);
+  transform: translateY(-8px);
+}
+
+.service-icon-wrapper {
+  height: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.3s ease;
+}
+
+.service-card:hover .service-icon-wrapper {
+  transform: scale(1.1);
+}
+
+@media (max-width: 991px) {
+  .banner-title {
+    font-size: 2.5rem;
+  }
+  .banner-banner-img {
+    -webkit-mask-image: none;
+    mask-image: none;
+    max-height: 400px;
+    margin-top: 2rem;
+  }
+}
